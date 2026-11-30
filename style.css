@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+body { background-color: #e9dfce;
+  color : #403125;
+  font-family : Georgia, serif;
+}
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items: center:
+    flex-direction: column;
+    padding-top:38vh;
+ }
+
+.home p{
+     font-size:12px;
+     letter-spacing:13px;
+     font-style:italic;
+}
+
+.home img {
+ width:350px;
+ max-width:80%;
+ height:auto;
+ margin-bottom:20px;
+}
+
+.inside {
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items: center;
+}
+.predmeti{
+ display: flex;
+ justify-content:center;
+ align-items:center;
+ gap:80px;
+ width:80%;
+}
+
+.predmeti img {
+ width:180px;
+ height:auto;
+}
+
+.galerija{ 
+ display:center;
+ align-items:center;
+ padding:80px 60px;
+ width:max-width; 
+}
+
+.galerija img {
+  width:140px;
+  height:200px;
+  object-fit:cover;
+  margin-left:-50px;
+  position:relative;
+  transition:transform 0.4 ease;
+  cursor:pointer;
+  flex-direction:row;
+ }
+
+.galerija img:first-child{margin-left:0;}
+
+.galerija img:hover{
+  transform:translateY(-30px) scale(1.12);
+  z-index:10;
+}
